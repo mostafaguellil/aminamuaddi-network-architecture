@@ -4,6 +4,15 @@ Network architecture for the Amina Muaddi boutique opening on Avenue Montaigne, 
 
 > **Documentation status:** Physical device placement and quantity are transcribed from the supplied three-level sketch. Link paths, VLANs, addressing and validation criteria are reference designs, not verified production configuration or completed test results. Live network details are intentionally omitted; this named case study is intended for private use.
 
+## Project overview
+
+<p align="center">
+  <img src="docs/images/boutique-storefront.webp" alt="Amina Muaddi Avenue Montaigne boutique storefront" width="31%" />
+  <img src="docs/images/boutique-interior.avif" alt="Amina Muaddi boutique interior and retail displays" width="66%" />
+</p>
+
+*Storefront and sales-floor interior — supplied project reference photographs.*
+
 ## Architecture
 
 ![Three-level retail network topology](docs/network-topology.svg)
@@ -48,6 +57,7 @@ See [deployment and acceptance checklist](docs/validation.md) for site survey, i
 
 ## Repository structure
 
+- `docs/images/` — boutique storefront and interior photographs
 - `docs/network-topology.svg` — editable vector architecture diagram
 - `docs/validation.md` — deployment and acceptance checklist
 - `README.md` — architecture summary and example segmentation
