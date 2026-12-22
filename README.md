@@ -7,8 +7,8 @@ Network architecture for the Amina Muaddi boutique opening on Avenue Montaigne, 
 ## Project overview
 
 <p align="center">
-  <img src="docs/images/boutique-storefront.webp" alt="Amina Muaddi Avenue Montaigne boutique storefront" width="31%" />
-  <img src="docs/images/boutique-interior.avif" alt="Amina Muaddi boutique interior and retail displays" width="66%" />
+  <img src="docs/images/boutique-storefront.webp" alt="Amina Muaddi Avenue Montaigne boutique storefront" width="34%" />
+  <img src="docs/images/boutique-interior.avif" alt="Amina Muaddi boutique interior and retail displays" width="64%" />
 </p>
 
 *Storefront and sales-floor interior — supplied project reference photographs.*
