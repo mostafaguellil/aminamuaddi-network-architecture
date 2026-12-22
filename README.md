@@ -1,8 +1,8 @@
-# Luxury Retail — Multi-Floor Network Architecture
+# Amina Muaddi — Boutique Network Architecture
 
-Network architecture for a boutique opening, designed around consistent in-store connectivity, a discreet wireless infrastructure and reliable access for retail operations.
+Network architecture for the Amina Muaddi boutique opening on Avenue Montaigne, Paris, designed around consistent in-store connectivity, a discreet wireless infrastructure and reliable access for retail operations.
 
-> **Documentation status:** Physical device placement and quantity are transcribed from the supplied three-level sketch. Link paths, VLANs, addressing and validation criteria are reference designs, not verified production configuration or completed test results. Client identity and live network details are intentionally omitted.
+> **Documentation status:** Physical device placement and quantity are transcribed from the supplied three-level sketch. Link paths, VLANs, addressing and validation criteria are reference designs, not verified production configuration or completed test results. Live network details are intentionally omitted; this named case study is intended for private use.
 
 ## Architecture
 
@@ -58,4 +58,4 @@ Network architecture · Wi-Fi mesh · VLAN/subnet planning · Layer 2 switching 
 
 ## Confidentiality
 
-Do not publish this repository or associate its physical diagram with an identifiable site without the client's approval. Actual IPs, SSIDs, configuration exports, serial numbers, credentials, site plans and measured coverage are excluded.
+Do not publish this repository or its physical diagram without the client's approval. Actual IPs, SSIDs, configuration exports, serial numbers, credentials, site plans and measured coverage are excluded.
