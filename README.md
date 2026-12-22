@@ -1,5 +1,7 @@
 # Amina Muaddi — Boutique Network Architecture
 
+**Author:** Mostafa GUELLIL
+
 Network infrastructure deployment for the Amina Muaddi boutique opening on Avenue Montaigne, Paris. The project provided multi-floor Wi-Fi connectivity for the sales floor and two stock levels, integrating a mesh network into a luxury retail environment.
 
 ## Project overview
